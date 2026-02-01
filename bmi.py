@@ -12,4 +12,4 @@ elif bmi < 24:
 elif bmi < 27:
     print("Weight normal")
 else:
-    print("體重肥胖")
+    print("體重肥胖!")
